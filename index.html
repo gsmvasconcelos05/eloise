@@ -61,7 +61,7 @@
   .print{position:relative;background:#fffdf6;padding:7px 7px 12px;box-shadow:0 1px 1px rgba(70,50,20,.18),0 8px 16px -8px rgba(70,50,20,.4);transform:rotate(var(--r,0deg))}
   .print::before{content:'';position:absolute;top:-11px;left:50%;width:62px;height:20px;margin-left:-31px;background:rgba(225,169,58,.55);transform:rotate(-3deg);box-shadow:0 1px 1px rgba(0,0,0,.08);z-index:2}
   .produto:nth-child(even) .print::before{background:rgba(155,176,122,.65);transform:rotate(2.5deg)}
-  .foto-box{position:relative;aspect-ratio:4/3;overflow:hidden;background:#fff;display:grid;place-items:center;font-size:56px}
+  .foto-box{position:relative;aspect-ratio:1/1;overflow:hidden;background:#fff;display:grid;place-items:center;font-size:56px}
   .foto-box img{width:100%;height:100%;object-fit:contain;display:block}
   .produto h2{font-family:var(--serif);font-variation-settings:"SOFT" 100;font-weight:600;font-size:1.02rem;line-height:1.25;margin:16px 4px 0}
   .produto .desc{font-size:.84rem;color:var(--suave);margin:4px 4px 0;flex:1;line-height:1.45}
@@ -180,17 +180,24 @@ const PRESENTES = [
   {id:1, icone:'🎱', nome:'Animais Bolinhas Divertidas', desc:'Fisher-Price. Bolinhas que pulam e giram, pra bebê explorar.', valor:51.55, link:'https://www.magazineluiza.com.br/brinquedo-fisher-price-animais-bolinhas-divertidas-para-bebes-bgx29/p/jejch4fede/br/bbpb/?seller_id=efacil'},
   {id:2, icone:'🚌', nome:'Painel de Atividades Ônibus', desc:'Fisher-Price. Sons e botões pra descobrir.', valor:65.99, link:'https://www.magazineluiza.com.br/brinquedo-para-bebes-painel-de-atividades-novos-sons-divertidos-onibus-fisher-price/p/kkhdg14gg0/br/jomo/?seller_id=oficialamericanas'},
   {id:3, icone:'🧱', nome:'Blocos grandes de encaixar (91 peças)', desc:'Peças grandes e coloridas, a partir de 18 meses.', valor:67.9, link:'https://www.magazineluiza.com.br/bloco-montar-e-encaixar-91-pecas-grandes-para-bebe-18-meses-acima-injetsul/p/dh54b7j791/br/blmo/?seller_id=lgptoys'},
-  {id:4, icone:'🥣', nome:'Potinho Empilhar & Rolar', desc:'Fisher-Price. Primeiras torres (e primeiras demolições).', valor:85.99, link:'https://www.magazineluiza.com.br/potinho-empilhar-rolar-fisher-price/p/180852900/br/jomo/?seller_id=magazineluiza'},
-  {id:5, icone:'📞', nome:'Telefone Infantil Chatter', desc:'Fisher-Price. O clássico que anda e faz barulhinho.', valor:87.99, link:'https://www.magazineluiza.com.br/telefone-infantil-chatter-telephone-fisher-price-dpn22/p/180891900/br/bauv/?seller_id=magazineluiza'},
-  {id:6, icone:'📚', nome:'Livro Musical Macaco Roxo na Árvore', desc:'Fisher-Price. Histórias com música pra ler junto.', valor:114.99, link:'https://www.magazineluiza.com.br/livro-musical-um-macaco-roxo-na-arvore-fisher-price/p/241836400/br/bauv/?seller_id=magazineluiza'},
-  {id:7, icone:'🦓', nome:'Zebra Blocos Surpresa', desc:'Fisher-Price. Encaixar, tirar e se surpreender.', valor:139.99, link:'https://www.magazineluiza.com.br/brinquedo-de-encaixar-zebra-blocos-surpresa-fisher-price-cgn63/p/180878300/br/brbl/?seller_id=magazineluiza'},
-  {id:8, icone:'🎶', nome:'Xilofone Infantil', desc:'Fisher-Price. A futura musicista da família começa aqui.', valor:149.99, link:'https://www.magazineluiza.com.br/xilofone-infantil-fisher-price-cmy09-mattel/p/220947900/br/xibr/?seller_id=magazineluiza'},
-  {id:9, icone:'🎵', nome:'Tapete Musical', desc:'Fisher-Price. Pra pisar, brincar e dançar.', valor:164.99, link:'https://www.magazineluiza.com.br/tapete-musical-fisher-price-multicolor-fun/p/227131000/br/imui/?seller_id=magazineluiza'},
-  {id:10, icone:'🦒', nome:'Girafa Pick-A-Blocks', desc:'Fisher-Price. Encaixe os blocos e monte a girafa.', valor:179.99, link:'https://www.magazineluiza.com.br/brinquedo-de-encaixar-girafa-pick-a-blocks-fisher-price-b4253/p/180816600/br/bmoo/?seller_id=magazineluiza'},
-  {id:11, icone:'🐧', nome:'Andador Pinguim de Empurrar', desc:'Fisher-Price. Apoio pros primeiros passos.', valor:279.99, link:'https://www.magazineluiza.com.br/andador-infantil-fisher-price-pinguim-de-empurrar/p/241876900/bb/adbb/?seller_id=magazineluiza'},
-  {id:12, icone:'🐒', nome:'Andador Amigo Macaco', desc:'Fisher-Price. Brinca sentadinha e depois anda junto.', valor:334.99, link:'https://www.magazineluiza.com.br/andador-amigo-macaco-aprenda-comigo-fisher-price-mattel/p/240411200/bb/adbb/?seller_id=magazineluiza'},
-  {id:13, icone:'🏰', nome:'Castelo de Blocos (28 peças)', desc:'Fisher-Price. Pra empilhar, derrubar e começar de novo.', valor:414.99, link:'https://www.magazineluiza.com.br/brinquedo-para-bebe-fisher-price-castelo-de-blocos-mattel-28-pecas/p/240071400/br/bmen/?seller_id=magazineluiza'},
-  {id:14, icone:'🎹', nome:'Tapete de Atividades com Piano', desc:'Fisher-Price. Piano e 10 brinquedos de atividades.', valor:424.99, link:'https://www.magazineluiza.com.br/tapete-de-atividades-mattel-fisher-price-com-piano-e-10-brinquedos-de-atividades/p/238632300/br/tcat/?seller_id=magazineluiza'}
+  {id:4, icone:'🐘', nome:'Elefante Veículo de Animais', desc:'Fisher-Price. Elefante com rodinhas, pra bebê brincar com os bichinhos.', valor:83.0, link:'https://www.magazineluiza.com.br/fisher-price-elefante-veiculo-de-animais-brinquedo-infantil-para-bebes-atividades-fischer-price/p/fbfk3a3jfg/br/bbpb/'},
+  {id:5, icone:'🥣', nome:'Potinho Empilhar & Rolar', desc:'Fisher-Price. Primeiras torres (e primeiras demolições).', valor:85.99, link:'https://www.magazineluiza.com.br/potinho-empilhar-rolar-fisher-price/p/180852900/br/jomo/?seller_id=magazineluiza'},
+  {id:6, icone:'📞', nome:'Telefone Infantil Chatter', desc:'Fisher-Price. O clássico que anda e faz barulhinho.', valor:87.99, link:'https://www.magazineluiza.com.br/telefone-infantil-chatter-telephone-fisher-price-dpn22/p/180891900/br/bauv/?seller_id=magazineluiza'},
+  {id:7, icone:'🚗', nome:'Atividades e Sons Divertidos (carrinho)', desc:'Fisher-Price. Sons e atividades pra descobrir.', valor:110.93, link:'https://www.magazineluiza.com.br/brinquedo-atividades-e-sons-divertidos-hxk32-fisher-price-cor-carro-mattel/p/eeh5jjcj7a/br/bauv/'},
+  {id:8, icone:'📚', nome:'Livro Musical Macaco Roxo na Árvore', desc:'Fisher-Price. Histórias com música pra ler junto.', valor:114.99, link:'https://www.magazineluiza.com.br/livro-musical-um-macaco-roxo-na-arvore-fisher-price/p/241836400/br/bauv/?seller_id=magazineluiza'},
+  {id:9, icone:'🧩', nome:'Blocos de Atividades para Passear', desc:'Fisher-Price. Blocos de atividades pra bebê levar pra passear.', valor:139.49, link:'https://www.magazineluiza.com.br/brinquedo-blocos-de-atividades-para-passear-8585-fisher-price/p/fj82kf26hd/br/bauv/'},
+  {id:10, icone:'🦓', nome:'Zebra Blocos Surpresa', desc:'Fisher-Price. Encaixar, tirar e se surpreender.', valor:139.99, link:'https://www.magazineluiza.com.br/brinquedo-de-encaixar-zebra-blocos-surpresa-fisher-price-cgn63/p/180878300/br/brbl/?seller_id=magazineluiza'},
+  {id:11, icone:'🎶', nome:'Xilofone Infantil', desc:'Fisher-Price. A futura musicista da família começa aqui.', valor:149.99, link:'https://www.magazineluiza.com.br/xilofone-infantil-fisher-price-cmy09-mattel/p/220947900/br/xibr/?seller_id=magazineluiza'},
+  {id:12, icone:'🎵', nome:'Tapete Musical', desc:'Fisher-Price. Pra pisar, brincar e dançar.', valor:164.99, link:'https://www.magazineluiza.com.br/tapete-musical-fisher-price-multicolor-fun/p/227131000/br/imui/?seller_id=magazineluiza'},
+  {id:13, icone:'📺', nome:'Controle Remoto Laugh & Learn', desc:'Fisher-Price. Controle remoto de brincar, com sons e músicas.', valor:167.57, link:'https://www.magazineluiza.com.br/brinquedo-educativo-fisher-price-laugh-learn-sis-remote-para-bebes/p/hkg6jk2g37/br/jomo/'},
+  {id:14, icone:'🦒', nome:'Girafa Pick-A-Blocks', desc:'Fisher-Price. Encaixe os blocos e monte a girafa.', valor:179.99, link:'https://www.magazineluiza.com.br/brinquedo-de-encaixar-girafa-pick-a-blocks-fisher-price-b4253/p/180816600/br/bmoo/?seller_id=magazineluiza'},
+  {id:15, icone:'🦫', nome:'Capivara de Atividades', desc:'Fisher-Price. Capivara cheia de atividades pra bebê explorar.', valor:194.99, link:'https://www.magazineluiza.com.br/fisher-price-brinquedo-de-atividades-capivara-para-bebes-mattel/p/ac6g6ck37h/br/jomo/'},
+  {id:16, icone:'🦊', nome:'Raposa Musical', desc:'Fisher-Price. Raposa musical da turma que faz música.', valor:197.1, link:'https://www.magazineluiza.com.br/raposa-musical-fisher-price-mattel-esquadrao-musica-colorido/p/jeaf0kf4dh/br/bauv/'},
+  {id:17, icone:'🗼', nome:'Torre de Atividade de Madeira', desc:'Fisher-Price. Torre de madeira cheia de atividades.', valor:218.5, link:'https://www.magazineluiza.com.br/torre-de-atividade-de-madeira-fisher-price-mattel/p/fc6jk329h7/br/jomo/'},
+  {id:18, icone:'🐧', nome:'Andador Pinguim de Empurrar', desc:'Fisher-Price. Apoio pros primeiros passos.', valor:279.99, link:'https://www.magazineluiza.com.br/andador-infantil-fisher-price-pinguim-de-empurrar/p/241876900/bb/adbb/?seller_id=magazineluiza'},
+  {id:19, icone:'🐒', nome:'Andador Amigo Macaco', desc:'Fisher-Price. Brinca sentadinha e depois anda junto.', valor:334.99, link:'https://www.magazineluiza.com.br/andador-amigo-macaco-aprenda-comigo-fisher-price-mattel/p/240411200/bb/adbb/?seller_id=magazineluiza'},
+  {id:20, icone:'🏰', nome:'Castelo de Blocos (28 peças)', desc:'Fisher-Price. Pra empilhar, derrubar e começar de novo.', valor:414.99, link:'https://www.magazineluiza.com.br/brinquedo-para-bebe-fisher-price-castelo-de-blocos-mattel-28-pecas/p/240071400/br/bmen/?seller_id=magazineluiza'},
+  {id:21, icone:'🎹', nome:'Tapete de Atividades com Piano', desc:'Fisher-Price. Piano e 10 brinquedos de atividades.', valor:424.99, link:'https://www.magazineluiza.com.br/tapete-de-atividades-mattel-fisher-price-com-piano-e-10-brinquedos-de-atividades/p/238632300/br/tcat/?seller_id=magazineluiza'}
 ];
 const reservado = {};
 const CORES = ['#e6a0b4','#e1a93a','#7d9bc9','#f3ecd6','#cf5a42'];
@@ -256,17 +263,24 @@ const FOTOS = {
   1: 'brinquedo-fisher-price-animais-bolinhas-divertidas-para-bebes-bgx29/efacil/3023863/4cebb6ae3e7b3df7908aad4afdf29c8b.jpeg',
   2: 'brinquedo-para-bebes-painel-de-atividades-novos-sons-divertidos-onibus-fisher-price/oficialamericanas/3739588/d79427bcb4f083920550ede2033cef23.jpeg',
   3: 'bloco-montar-e-encaixar-91-pecas-grandes-para-bebe-18-meses-acima-injetsul/lgptoys/11330441403/44a5cbd41de195f337b0b7081731d27e.jpeg',
-  4: 'potinho-empilhar-rolar-fisher-price/magazineluiza/180852900/222598bfc4096123e6a6e60219ca5c65.jpg',
-  5: 'telefone-infantil-chatter-telephone-fisher-price-dpn22/magazineluiza/180891900/d99fd4cae83fe795cb672d5c69f295ee.jpg',
-  6: 'livro-musical-um-macaco-roxo-na-arvore-fisher-price/magazineluiza/241836400/2b7a2c276dd205162738f36a294faf8d.jpg',
-  7: 'brinquedo-de-encaixar-zebra-blocos-surpresa-fisher-price-cgn63/magazineluiza/180878300/c5fd1597ba61c88482ed1d37bb8e5337.jpg',
-  8: 'xilofone-infantil-fisher-price-cmy09-mattel/magazineluiza/220947900/59de8388229746aa0b1e5d13e827d02b.jpg',
-  9: 'tapete-musical-fisher-price-multicolor-fun/magazineluiza/227131000/bd941756c05d5aad5e2f0adffcda433a.jpg',
-  10: 'brinquedo-de-encaixar-girafa-pick-a-blocks-fisher-price-b4253/magazineluiza/180816600/c2827472a0ebdb541af4e49d93bc9654.jpg',
-  11: 'andador-infantil-fisher-price-pinguim-de-empurrar/magazineluiza/241876900/d57e90106f9523a18d2e0acdfd0488f1.jpg',
-  12: 'andador-amigo-macaco-aprenda-comigo-fisher-price-mattel/magazineluiza/240411200/9ed1ed73455cee80d541692d77db43ca.jpg',
-  13: 'brinquedo-para-bebe-fisher-price-castelo-de-blocos-mattel-28-pecas/magazineluiza/240071400/55c89846c8e09f1439ff99a2f8ef103f.jpg',
-  14: 'tapete-de-atividades-mattel-fisher-price-com-piano-e-10-brinquedos-de-atividades/magazineluiza/238632300/bee461382d53166541cfcc0249259c21.jpg',
+  4: 'fisher-price-elefante-veiculo-de-animais-brinquedo-infantil-para-bebes-atividades-fischer-price/mrpresentesesperanca/t50161/4b9c129496e9e7538dd3180aa8c735cb.jpeg',
+  5: 'potinho-empilhar-rolar-fisher-price/magazineluiza/180852900/222598bfc4096123e6a6e60219ca5c65.jpg',
+  6: 'telefone-infantil-chatter-telephone-fisher-price-dpn22/magazineluiza/180891900/d99fd4cae83fe795cb672d5c69f295ee.jpg',
+  7: 'brinquedo-atividades-e-sons-divertidos-hxk32-fisher-price-cor-carro-mattel/maisquebrinquedos/mqb-129187-hxk33/60967f0b635eac0b590bb74d2a7d45e9.jpeg',
+  8: 'livro-musical-um-macaco-roxo-na-arvore-fisher-price/magazineluiza/241836400/2b7a2c276dd205162738f36a294faf8d.jpg',
+  9: 'brinquedo-blocos-de-atividades-para-passear-8585-fisher-price/generalbrinquedos/652270-gml94/67f00167363763ca13ec08d6124a3d3d.jpeg',
+  10: 'brinquedo-de-encaixar-zebra-blocos-surpresa-fisher-price-cgn63/magazineluiza/180878300/c5fd1597ba61c88482ed1d37bb8e5337.jpg',
+  11: 'xilofone-infantil-fisher-price-cmy09-mattel/magazineluiza/220947900/59de8388229746aa0b1e5d13e827d02b.jpg',
+  12: 'tapete-musical-fisher-price-multicolor-fun/magazineluiza/227131000/bd941756c05d5aad5e2f0adffcda433a.jpg',
+  13: 'brinquedo-educativo-fisher-price-laugh-learn-sis-remote-para-bebes/nocnocestadosunidos/buybox-cpb0bsp28x8m/f79f5199cc6c86b095d4106133a6b990.jpeg',
+  14: 'brinquedo-de-encaixar-girafa-pick-a-blocks-fisher-price-b4253/magazineluiza/180816600/c2827472a0ebdb541af4e49d93bc9654.jpg',
+  15: 'fisher-price-brinquedo-de-atividades-capivara-para-bebes-mattel/do-re-mibrinquedos/jfw58/c8ac1db73180b69700c82f74254cc2a3.jpeg',
+  16: 'raposa-musical-fisher-price-mattel-esquadrao-musica-colorido/nuvemdealgodao/hyl38/baff9e32238544288836338eacdc8a7c.jpeg',
+  17: 'torre-de-atividade-de-madeira-fisher-price-mattel/carrefouroficial/900013053/de2f7a483740e270a94b20b024077a23.jpeg',
+  18: 'andador-infantil-fisher-price-pinguim-de-empurrar/magazineluiza/241876900/d57e90106f9523a18d2e0acdfd0488f1.jpg',
+  19: 'andador-amigo-macaco-aprenda-comigo-fisher-price-mattel/magazineluiza/240411200/9ed1ed73455cee80d541692d77db43ca.jpg',
+  20: 'brinquedo-para-bebe-fisher-price-castelo-de-blocos-mattel-28-pecas/magazineluiza/240071400/55c89846c8e09f1439ff99a2f8ef103f.jpg',
+  21: 'tapete-de-atividades-mattel-fisher-price-com-piano-e-10-brinquedos-de-atividades/magazineluiza/238632300/bee461382d53166541cfcc0249259c21.jpg',
 };
 const FOTO_BASE = 'https://a-static.mlcdn.com.br/800x560/';
 
